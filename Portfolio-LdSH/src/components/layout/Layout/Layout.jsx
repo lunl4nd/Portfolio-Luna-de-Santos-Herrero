@@ -1,0 +1,15 @@
+import styles from './Layout.module.css';
+import Navbar from '../Navbar/Navbar';
+import Footer from '../Footer/Footer';
+
+const Layout = ({ children }) => {
+  return (
+    <div className={styles.layout}>
+      <Navbar />
+      <main className={styles.main}>{children}</main>
+      <Footer />
+    </div>
+  );
+};
+
+export default Layout;

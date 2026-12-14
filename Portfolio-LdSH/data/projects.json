@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Amor UTNeano",
+        "description": "Primer proyecto de la UTN, donde se muestra el amor en la universidad y sus estudiantes. Se utilizó C++ y SFML para el  desarrollo del juego. En este proyecto se aplicaron conceptos de programación orientada a objetos, manejo de memoria y diseño de interfaces gráficas. Aunque  el proyecto actualmente no funciona debido a la falta de mantenimiento, sigue siendo un ejemplo de cómo se pueden aplicar los conocimientos adquiridos en la carrera para crear un producto funcional y atractivo.",
+        "image": "/amorutneano.png",
+        "link": "https://github.com/lunl4nd/AmorUtneano"
+    },
+    {
+        "id": 2,
+        "title": "E-commerce con  HTML, CSS y JavaScript",
+        "description": "Proyecto final del curso Front-End HTML de Talento Tech. En este proyecto se desarrolló un e-commerce utilizando HTML, CSS y JavaScript. Se aplicaron conceptos de diseño web, interactividad y manejo de datos para crear una experiencia de usuario atractiva y funcional. El proyecto incluye características como carrito de compras y validación de formularios.",
+        "image": "/e-commerceHTML.png",
+        "link": "https://github.com/lunl4nd/PROYECTO-FINAL-FRONT-END-HTML"
+    },
+    {
+        "id": 3,
+        "title": "E-commerce con  React y Firebase",
+        "description": "Proyecto final del curso React JS de Talento Tech. En este proyecto se desarrolló un e-commerce utilizando React y Firebase. Se aplicaron conceptos de desarrollo web, interactividad y manejo de datos para crear una experiencia de usuario atractiva y funcional. El proyecto incluye características como carrito de compras, login, y CRUD de productos. Además, se implementó la autenticación de usuarios y la integración con Firebase para el almacenamiento de datos.",
+        "image": "/e-commerceReact.png",
+        "link": "https://github.com/lunl4nd/Proyecto-Final-React-Js"
+    }
+]

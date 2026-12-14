@@ -1,0 +1,105 @@
+.home{
+    position: relative;
+    transform: translateY(-5rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 6rem 2rem;
+    min-height: 60vh;
+    scroll-margin-top: 40px;
+}
+
+.home:first-of-type {
+    min-height: unset;
+    padding-bottom: 0;
+}
+
+.home:nth-of-type(2) {
+    min-height: unset;
+    justify-content: flex-start;
+    padding: 0 2rem;
+}
+
+.home:nth-of-type(2) h1 {
+    margin-top: 2rem;
+}
+
+.home:nth-of-type(3) {
+    min-height: unset;
+    transform: none;
+    justify-content: flex-start;
+    padding: 0 2rem;
+    margin-bottom:5rem;
+}
+
+.home:nth-of-type(3) h1 {
+    margin-top: 2rem;
+}
+
+.home h1 {
+    margin-bottom: 0;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+.skillCard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skillCard img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+@media (max-width: 640px) {
+    .skillsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.description{
+    font-size:1.25rem;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+}
+
+.tasks{
+    width: 70%;
+    color:#e9d6fc;
+}
+.divider {
+    width: 100%;
+    height: 30px;
+    margin-top: -0.5rem;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.divider::before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-image: url('/divider-tile.png');
+    background-repeat: repeat-x;
+    background-size: 34.5px 30px;
+    animation: dividerScroll 5s linear infinite;
+}
+
+@keyframes dividerScroll {
+    to {
+        background-position: -34.5px 0;
+    }
+}

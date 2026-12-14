@@ -1,0 +1,87 @@
+.documents {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2rem;
+}
+
+.documents h1 {
+  margin: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 1px solid #500c88;
+}
+
+.tabs button {
+  padding: 0.75rem 1.25rem;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: #e9d6fc;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  background: #21172b;
+}
+
+.tabs .activeTab {
+  border-color: #500c88;
+  background: #15121a;
+  color: #d3a2ff;
+}
+
+.tabs button:focus-visible {
+  outline: 2px solid #d3a2ff;
+  outline-offset: 2px;
+}
+
+.preview {
+  width: 100%;
+  max-width: 1000px;
+  height: min(75vh, 900px);
+  min-height: 480px;
+  overflow: hidden;
+  border: 1px solid #500c88;
+  border-radius: 8px;
+  background: #15121a;
+}
+
+.preview iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.openLink {
+  color: #d3a2ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.openLink:hover {
+  text-decoration: underline;
+}
+
+.openLink:focus-visible {
+  outline: 2px solid #d3a2ff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .documents {
+    padding: 1.25rem;
+  }
+
+  .preview {
+    height: 70vh;
+    min-height: 400px;
+  }
+}

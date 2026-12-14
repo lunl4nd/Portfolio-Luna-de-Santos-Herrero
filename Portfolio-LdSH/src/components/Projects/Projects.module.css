@@ -1,0 +1,101 @@
+.projects {
+  padding: 2rem;
+  scroll-margin-top: 56px;
+}
+
+.projects h1 {
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.card {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #500c88;
+  border-radius: 12px;
+  background: #15121a;
+  color: #e9d6fc;
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #d3a2ff;
+}
+
+.card:focus-visible {
+  outline: 2px solid #d3a2ff;
+  outline-offset: 4px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.cardTitle {
+  margin: 0;
+  padding: 1rem;
+  color: #e9d6fc;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: #e9d6fc;
+  text-align: left;
+}
+
+.detail h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.detailImage {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+}
+
+.detail p {
+  line-height: 1.6;
+}
+
+.detail a {
+  color: #d3a2ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.detail a:hover {
+  text-decoration: underline;
+}
+
+.detail a:focus-visible {
+  outline: 2px solid #d3a2ff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
